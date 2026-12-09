@@ -23,7 +23,7 @@ Cache Go values with synchronous writes, byte budgets, and one load per cold key
 Use negative caching to remember missing records and TTL jitter to spread out expiration.
 No dependencies.
 
-**Status:** pre-1.0; the public API may change. Requires Go 1.24 or newer.
+**Status:** pre-1.0; the public API may change. Requires Go 1.25 or newer.
 
 [Quick start](https://github.com/andared/sanecache#quick-start) ·
 [API reference](https://pkg.go.dev/github.com/andared/sanecache) ·
